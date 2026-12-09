@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #102D91;
+  --primary-hover: #183DB8;
+  --red: #F00016;
+  --pink: #C00072;
+  --purple: #650080;
+  --yellow: #FFD900;
+  --white: #FFFFFF;
+  --dark: #101014;
+  --surface: #17171E;
+  --surface-elevated: #1E1E28;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-secondary: #A6ACBC;
+
+  --hero-gradient: linear-gradient(
+    115deg,
+    #F00016,
+    #C00072,
+    #650080,
+    #102D91
+  );
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--dark);
+    color: var(--white);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-gradient-bg {
+  background: var(--hero-gradient);
+}
+
+.hero-gradient-text {
+  background: linear-gradient(115deg, #FFFFFF 0%, #FFFFFF 35%, #FFD900 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-accent-bar {
+  background: var(--hero-gradient);
+}
+
+.glass-panel {
+  background: rgba(23, 23, 30, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-card {
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+}
+
+/* 3D book card interaction */
+.book-stage {
+  perspective: 1100px;
+}
+
+.book-3d {
+  transform-style: preserve-3d;
+  transition: transform 420ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.book-stage:hover .book-3d {
+  transform: rotateY(-10deg) rotateX(3deg) translateY(-6px);
+  box-shadow: 18px 24px 44px rgba(0, 0, 0, 0.55), 0 0 36px rgba(192, 0, 114, 0.22);
+}
+
+/* Subtle ambient gradient shift for hero accent glow */
+@keyframes ambientPulse {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.58;
+    transform: scale(1.04);
+  }
+}
+
+.animate-ambient-glow {
+  animation: ambientPulse 7s ease-in-out infinite;
+}
+
+/* Respect user reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ambient-glow,
+  .book-3d {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+  .book-stage:hover .book-3d {
+    transform: none !important;
+  }
+}

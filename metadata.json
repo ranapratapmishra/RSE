@@ -1,0 +1,6 @@
+{
+  "name": "REBEL Spoken English",
+  "description": "Premium educational platform for REBEL Spoken English, directed by Kanhaiya Sir. Explore spoken English courses, live classes, growth insights, study materials, and books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
