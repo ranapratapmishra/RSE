@@ -18,7 +18,7 @@ export const booksData: Book[] = [
       'Structured daily speaking patterns, practical sentence drills, and conversation builders for confident everyday English.',
     price: null,
     coverKey: 'bookCoverDefault',
-    amazonUrl: 'ADD_AMAZON_PRODUCT_URL_HERE',
+    amazonUrl: 'https://amzn.in/d/05F8Exon',
     editionNote: 'Configurable Book Slot 01',
   },
   {

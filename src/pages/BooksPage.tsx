@@ -71,21 +71,24 @@ export const BooksPage: React.FC = () => {
           </div>
         </div>
       </section>
-
-      {/* Books Showcase Grid */}
+ 
+      {/* * Books Showcase Grid */}
       <section className="py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div
+        {/*<div 
             role="note"
             className="rounded-2xl bg-[#17171E] border border-white/10 px-5 py-3.5 flex items-start sm:items-center gap-3 text-xs sm:text-sm text-[#A6ACBC]"
           >
             <Info className="w-4 h-4 text-[#FFD900] shrink-0 mt-0.5 sm:mt-0" />
             <span>
               Official Amazon purchase links open in a new tab once added. Titles awaiting
-              verified Amazon URLs display <strong className="text-white">Coming Soon</strong>{' '}
+              verified Amazon URLs display 
+             <a href="https://amzn.in/d/05F8Exon">Buy Now</a>
+
+              {' '}
               and can be enquired directly via WhatsApp.
             </span>
-          </div>
+          </div> */}
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {filteredBooks.map((book) => (

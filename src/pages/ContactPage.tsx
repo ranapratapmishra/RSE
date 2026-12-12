@@ -209,11 +209,11 @@ export const ContactPage: React.FC = () => {
                 >
                   <MapPin className="w-7 h-7 text-[#FFD900] mb-2" />
                   <p className="text-sm font-semibold text-white">
-                    Map Embed Ready for Confirmed Address
+                    <a href="https://maps.app.goo.gl/brGeKQCh9H9UDfSj6">Rebel Spoken English</a>
+              
                   </p>
                   <p className="text-xs text-[#A6ACBC] mt-1 max-w-xs">
-                    Add your verified institute address or Google Maps embed once
-                    confirmed.
+                    3rd Floor Pandui Place , Boring Road Chauraha , Patna Bihar 800001
                   </p>
                 </div>
               </div>
