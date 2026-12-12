@@ -15,7 +15,7 @@ export const liveClassFormats = {
   offline: {
     title: 'Offline Classroom Sessions',
     subtitle: 'Immersive in-person speaking studio with stage and group activities.',
-    imageKey: 'groupDiscussion',
+    imageKey: 'offlineClassroom',
     highlights: [
       'Face-to-face group discussions and debate circles',
       'Dedicated podium and public speaking sessions',

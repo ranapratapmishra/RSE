@@ -18,7 +18,7 @@ export const coursesData: Course[] = [
     duration: null,
     schedule: null,
     feeNote: null,
-    imageKey: 'groupDiscussion',
+    imageKey: 'spokenEnglishFoundation',
     featured: true,
     outcomes: [
       'Form clear, natural sentences in daily conversations',
@@ -77,7 +77,7 @@ export const coursesData: Course[] = [
     duration: null,
     schedule: null,
     feeNote: null,
-    imageKey: 'liveOnlineClass',
+    imageKey: 'fluentCommunication',
     featured: true,
     outcomes: [
       'Think directly in English during fast conversations',
@@ -136,7 +136,7 @@ export const coursesData: Course[] = [
     duration: null,
     schedule: null,
     feeNote: null,
-    imageKey: 'publicSpeaking',
+    imageKey: 'interviewCareer',
     featured: true,
     outcomes: [
       'Deliver structured self-introductions and career stories',

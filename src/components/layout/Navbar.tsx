@@ -45,11 +45,10 @@ export const Navbar: React.FC = () => {
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-colors duration-200 ${
-        scrolled
+      className={`sticky top-0 z-40 transition-colors duration-200 ${scrolled
           ? 'bg-[#101014]/92 backdrop-blur-xl border-b border-white/10'
           : 'bg-[#101014]/80 backdrop-blur-md border-b border-white/6'
-      }`}
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-6">
         {/* Zone 1: Clean single-line brand wordmark */}
@@ -58,13 +57,11 @@ export const Navbar: React.FC = () => {
           className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
           aria-label={siteConfig.brandName}
         >
-          <span
-            className="w-9 h-9 rounded-xl flex items-center justify-center font-display font-extrabold text-white text-lg shadow-sm shrink-0"
-            style={{ background: 'var(--hero-gradient)' }}
-            aria-hidden="true"
-          >
-            R
-          </span>
+          <img
+            src="https://res.cloudinary.com/iccjj1qt/image/upload/v1797047766/rebel_spoken_english_logo_clean.png"
+            alt="REBEL Spoken English Logo"
+            className="w-12 h-12 sm:w-14 sm:h-14 object-contain shrink-0"
+          />
           <span className="font-display font-extrabold text-base sm:text-lg tracking-tight text-white">
             REBEL <span className="font-semibold text-white/85">Spoken English</span>
           </span>
@@ -81,10 +78,9 @@ export const Navbar: React.FC = () => {
               to={item.to}
               end={item.to === '/'}
               className={({ isActive }) =>
-                `relative py-1 text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${
-                  isActive
-                    ? 'text-white'
-                    : 'text-[#A6ACBC] hover:text-white'
+                `relative py-1 text-sm font-medium transition-colors whitespace-nowrap shrink-0 ${isActive
+                  ? 'text-white'
+                  : 'text-[#A6ACBC] hover:text-white'
                 }`
               }
             >
@@ -144,10 +140,9 @@ export const Navbar: React.FC = () => {
                   to={item.to}
                   end={item.to === '/'}
                   className={({ isActive }) =>
-                    `px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
-                      isActive
-                        ? 'bg-[#102D91] text-white'
-                        : 'text-[#A6ACBC] hover:text-white hover:bg-white/6'
+                    `px-4 py-3 rounded-xl text-sm font-medium transition-colors ${isActive
+                      ? 'bg-[#102D91] text-white'
+                      : 'text-[#A6ACBC] hover:text-white hover:bg-white/6'
                     }`
                   }
                 >

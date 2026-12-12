@@ -20,30 +20,54 @@ export interface AssetEntry {
 }
 
 export const assets: Record<string, AssetEntry> = {
+
   instructorHero: {
-    src: '/src/assets/images/hero_mentor_studio_1796836285296.jpg',
-    alt: 'Kanhaiya Sir — Director and Lead Mentor at REBEL Spoken English (replaceable portrait)',
-    isTemporaryPlaceholder: true,
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797078502/Cinematic_Studio_Portrait_with_Colored_Rim_Lighting.png',
+    alt: 'Kanhaiya Sir — Director and Lead Mentor at REBEL Spoken English',
+    isTemporaryPlaceholder: false,
   },
+
   instructorProfile: {
-    src: '/src/assets/images/hero_mentor_studio_1796836285296.jpg',
-    alt: 'Mentor portrait placeholder for Kanhaiya Sir',
-    isTemporaryPlaceholder: true,
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797078976/Dramatic_Dual-Tone_Studio_Portrait.png',
+    alt: 'Kanhaiya Sir — Director and Lead Mentor at REBEL Spoken English',
+    isTemporaryPlaceholder: false,
   },
+
+
   groupDiscussion: {
-    src: '/src/assets/images/activity_group_discussion_1796836285726.jpg',
-    alt: 'Learners participating in a spoken English group discussion workshop',
-    isTemporaryPlaceholder: true,
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797057019/rebel_clean_08.jpg',
+    alt: 'REBEL Spoken English students participating in group discussions',
+    isTemporaryPlaceholder: false,
+  },
+  offlineClassroom: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797057019/rebel_clean_03.jpg',
+    alt: 'REBEL Spoken English offline classroom sessions',
+    isTemporaryPlaceholder: false,
+  },
+  spokenEnglishFoundation: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797057021/rebel_clean_05.jpg',
+    alt: 'REBEL Spoken English Foundation Course',
+    isTemporaryPlaceholder: false,
   },
   publicSpeaking: {
-    src: '/src/assets/images/activity_public_speaking_1796836286786.jpg',
-    alt: 'Learner practising public speaking and presentation delivery on stage',
-    isTemporaryPlaceholder: true,
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797057021/rebel_clean_09.jpg',
+    alt: 'Public Speaking and Stage Confidence Course',
+    isTemporaryPlaceholder: false,
+  },
+  interviewCareer: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797056677/rebel_clean_01.jpg',
+    alt: 'Interview and Career Communication Course',
+    isTemporaryPlaceholder: false,
   },
   liveOnlineClass: {
-    src: '/src/assets/images/live_online_class_1796836287610.jpg',
-    alt: 'Interactive online live English class studio setup',
-    isTemporaryPlaceholder: true,
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797057021/rebel_clean_05.jpg',
+    alt: 'REBEL Spoken English Live Online Workshops',
+    isTemporaryPlaceholder: false,
+  },
+  fluentCommunication: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797057020/rebel_clean_07.jpg',
+    alt: 'Fluent Communication and Confidence Course',
+    isTemporaryPlaceholder: false,
   },
   bookCoverDefault: {
     src: '/src/assets/images/book_cover_english_1796836286363.jpg',
