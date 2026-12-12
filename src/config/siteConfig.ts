@@ -14,18 +14,18 @@ export const siteConfig = {
 
   // Configure with country code and digits only (no +, spaces, or dashes).
   // Example: "919876543210"
-  whatsappNumber: '',
+  whatsappNumber: '83406 22445',
 
   // Confirmed contact details (leave empty until verified by institute)
-  contactPhone: '',
-  contactEmail: '',
-  address: '',
-  officeHours: '',
+  contactPhone: '83406 22445',
+  contactEmail: 'rebelspokenenglishbihar@gmail.com',
+  address: '3rd Floor Pandui Place, Boring Road Chauraha, Patna, Bihar 800001',
+  officeHours: '6:00 AM - 9:00 PM (Mon-Sat)',
 
   // Social links (only valid URLs render as active links)
   socialLinks: {
-    youtube: '',
-    instagram: '',
+    youtube: 'https://www.youtube.com/@rebelspokenenglish',
+    instagram: 'https://www.instagram.com/rebelspokenenglish?evlk=b2s5OGVqd3ZkbGtn',
     facebook: '',
     linkedin: '',
   },
@@ -88,7 +88,7 @@ export const isValidExternalUrl = (url: string | null | undefined): boolean => {
   const trimmed = url.trim();
   if (
     !trimmed ||
-    trimmed.includes('ADD_AMAZON_PRODUCT_URL_HERE') ||
+    trimmed.includes('https://amzn.in/d/05F8Exon') ||
     trimmed.includes('PLACEHOLDER')
   ) {
     return false;
