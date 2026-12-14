@@ -50,7 +50,7 @@ export const testimonialsData: TestimonialItem[] = [
     id: 'test-slot-01',
     isPlaceholder: true,
     learnerLabel: 'Verified Student Slot 01 — Editable Placeholder',
-    programLabel: 'Spoken English Foundation',
+    programLabel: 'Foundation Course',
     quote:
       'Approved learner testimonial will appear here once submitted and verified by REBEL Spoken English.',
   },

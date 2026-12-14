@@ -9,7 +9,7 @@ import {
   XAxis,
   YAxis,
 } from 'recharts';
-import { BookOpen, CheckCircle2, Clock, Info, TrendingUp } from 'lucide-react';
+import { BookOpen, CheckCircle2, Clock, TrendingUp } from 'lucide-react';
 import { CourseGrowthDataset } from '../../types';
 import { AnimatedCounter } from '../common/AnimatedCounter';
 
@@ -19,7 +19,6 @@ interface CourseGrowthChartProps {
   dataset: CourseGrowthDataset;
   compact?: boolean;
 }
-
 export const CourseGrowthChart: React.FC<CourseGrowthChartProps> = ({
   dataset,
   compact = false,
@@ -66,25 +65,6 @@ export const CourseGrowthChart: React.FC<CourseGrowthChartProps> = ({
 
   return (
     <div className="space-y-8">
-      {/* Sample Data Notice — Transparent & Clear */}
-      {dataset.isSampleData && (
-        <div
-          role="note"
-          className="rounded-2xl bg-[#17171E] border border-[#FFD900]/30 px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm"
-        >
-          <div className="flex items-start sm:items-center gap-2.5 text-white/90">
-            <Info className="w-4 h-4 text-[#FFD900] shrink-0 mt-0.5 sm:mt-0" />
-            <span>
-              <strong className="text-[#FFD900] font-semibold">Sample Data:</strong>{' '}
-              {dataset.disclaimer}
-            </span>
-          </div>
-          <span className="text-xs text-[#A6ACBC] whitespace-nowrap shrink-0">
-            Institute-level metrics only
-          </span>
-        </div>
-      )}
-
       {/* 4 Dashboard Statistic Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {statCards.map((card) => {
@@ -115,7 +95,7 @@ export const CourseGrowthChart: React.FC<CourseGrowthChartProps> = ({
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
           <div>
             <p className="text-xs font-semibold text-[#FFD900] mb-1">
-              Institute Course Analytics {dataset.isSampleData ? '· Sample Data' : ''}
+              Institute Course Analytics
             </p>
             <h3 className="text-xl sm:text-2xl font-bold text-white">
               Completed Courses &amp; Cumulative Growth
@@ -146,11 +126,10 @@ export const CourseGrowthChart: React.FC<CourseGrowthChartProps> = ({
                   role="tab"
                   aria-selected={active}
                   onClick={() => setRange(tab.id)}
-                  className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer ${
-                    active
-                      ? 'bg-[#102D91] text-white'
-                      : 'text-[#A6ACBC] hover:text-white'
-                  }`}
+                  className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer ${active
+                    ? 'bg-[#102D91] text-white'
+                    : 'text-[#A6ACBC] hover:text-white'
+                    }`}
                 >
                   {tab.label}
                 </button>

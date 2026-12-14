@@ -226,7 +226,7 @@ export const HomePage: React.FC = () => {
                       {siteConfig.directorName}
                     </p>
                     <p className="text-xs text-[#A6ACBC] mt-1">
-                      {siteConfig.brandName} · Replaceable Studio Portrait
+                      {siteConfig.brandName} ·
                     </p>
                   </div>
                 </div>
@@ -583,7 +583,6 @@ export const HomePage: React.FC = () => {
             <div className="flex items-center justify-between gap-4 mb-6">
               <p className="text-xs font-semibold text-[#FFD900]">
                 {currentTestimonial.programLabel}
-                {currentTestimonial.isPlaceholder ? ' · Placeholder Slot' : ''}
               </p>
               <div className="flex items-center gap-2">
                 <button

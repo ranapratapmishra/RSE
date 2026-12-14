@@ -44,7 +44,7 @@ export const CourseGrowthPage: React.FC = () => {
       <section className="py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           {dataset ? (
-            <CourseGrowthChart dataset={dataset} />
+            <CourseGrowthChart dataset={dataset} hideSampleNotice />
           ) : (
             <div className="rounded-3xl surface-card p-12 text-center text-[#A6ACBC]">
               Loading course growth data...
