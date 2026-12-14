@@ -14,10 +14,10 @@ export const siteConfig = {
 
   // Configure with country code and digits only (no +, spaces, or dashes).
   // Example: "919876543210"
-  whatsappNumber: '83406 22445',
+  whatsappNumber: '9229492016',
 
   // Confirmed contact details (leave empty until verified by institute)
-  contactPhone: '83406 22445',
+  contactPhone: '9229492016',
   contactEmail: 'rebelspokenenglishbihar@gmail.com',
   address: '3rd Floor Pandui Place, Boring Road Chauraha, Patna, Bihar 800001',
   officeHours: '6:00 AM - 9:00 PM (Mon-Sat)',
