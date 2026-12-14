@@ -15,6 +15,8 @@ import {
   Sparkles,
   Users,
   Volume2,
+  MonitorPlay,
+  MapPin,
 } from 'lucide-react';
 import { usePageTitle } from '../hooks/usePageTitle';
 import { useWhatsApp } from '../context/WhatsAppContext';
@@ -233,6 +235,91 @@ export const HomePage: React.FC = () => {
           </div>
         </div>
       </section>
+
+
+
+      {/* B. ONLINE & OFFLINE LIVE CLASSES */}
+      <section
+        className="relative overflow-hidden py-16 sm:py-20 bg-cover bg-center"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2000&q=85')",
+        }}
+      >
+        {/* Dark Background Overlay */}
+        <div className="absolute inset-0 bg-[#080D20]/85" />
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          {/* Heading */}
+          <div className="text-center max-w-xl mx-auto mb-10">
+            <span className="text-xs font-bold tracking-[0.2em] text-[#FFD900]">
+              LEARN YOUR WAY
+            </span>
+
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+              Learn Online. Learn Offline.
+            </h2>
+
+            <p className="text-sm text-white/75 mt-3">
+              One goal. Two ways to become confident in English.
+            </p>
+          </div>
+
+          {/* Class Cards */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto">
+
+            {/* Online Card */}
+            <div className="rounded-2xl border border-white/20
+        bg-white/10 backdrop-blur-md p-6 sm:p-8
+        hover:bg-white/15 transition-all duration-300">
+
+              <MonitorPlay className="w-9 h-9 text-[#FFD900] mb-5" />
+
+              <h3 className="text-xl font-bold text-white mb-2">
+                Online Live Classes
+              </h3>
+
+              <p className="text-sm text-white/70 mb-6">
+                Live sessions from the comfort of your home.
+              </p>
+
+              <Link
+                to="/live-classes"
+                className="inline-flex items-center gap-2 text-sm
+            font-semibold text-[#FFD900] hover:text-white">
+                Explore Classes <ArrowRight size={17} />
+              </Link>
+            </div>
+
+            {/* Offline Card */}
+            <div className="rounded-2xl border border-white/20
+        bg-white/10 backdrop-blur-md p-6 sm:p-8
+        hover:bg-white/15 transition-all duration-300">
+
+              <MapPin className="w-9 h-9 text-[#FFD900] mb-5" />
+
+              <h3 className="text-xl font-bold text-white mb-2">
+                Offline Classroom
+              </h3>
+
+              <p className="text-sm text-white/70 mb-6">
+                Face-to-face learning with practical speaking activities.
+              </p>
+
+              <Link
+                to="/live-classes"
+                className="inline-flex items-center gap-2 text-sm
+            font-semibold text-[#FFD900] hover:text-white">
+                Explore Classes <ArrowRight size={17} />
+              </Link>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
 
       {/* B. LEARNING BENEFITS */}
       <section className="py-16 sm:py-24">
@@ -535,11 +622,10 @@ export const HomePage: React.FC = () => {
                     aria-selected={idx === activeTestimonial}
                     aria-label={`View slide ${idx + 1}`}
                     onClick={() => setActiveTestimonial(idx)}
-                    className={`h-2 rounded-full transition-all cursor-pointer ${
-                      idx === activeTestimonial
-                        ? 'w-7 bg-[#FFD900]'
-                        : 'w-2 bg-white/25 hover:bg-white/45'
-                    }`}
+                    className={`h-2 rounded-full transition-all cursor-pointer ${idx === activeTestimonial
+                      ? 'w-7 bg-[#FFD900]'
+                      : 'w-2 bg-white/25 hover:bg-white/45'
+                      }`}
                   />
                 ))}
               </div>
