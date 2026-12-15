@@ -574,7 +574,7 @@ export const HomePage: React.FC = () => {
           <SectionHeader
             kicker="Learner Voices"
             title="Student Stories"
-            subtitle="Editable showcase reserved exclusively for verified, approved learner testimonials."
+            subtitle="Real stories. Growing confidence. Better communication."
           />
 
           <div className="rounded-3xl surface-card p-7 sm:p-10 max-w-4xl">
