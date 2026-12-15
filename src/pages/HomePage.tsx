@@ -236,14 +236,12 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
-
-
       {/* B. ONLINE & OFFLINE LIVE CLASSES */}
       <section
         className="relative overflow-hidden py-16 sm:py-20 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2000&q=85')",
+            "url('https://res.cloudinary.com/iccjj1qt/image/upload/v1797319270/background_image.avif')",
         }}
       >
         {/* Dark Background Overlay */}

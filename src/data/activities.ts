@@ -45,29 +45,31 @@ export const activitiesData: ActivityItem[] = [
  * Replace these editable slots with approved learner testimonials
  * once written permission is obtained.
  */
+
+
 export const testimonialsData: TestimonialItem[] = [
   {
     id: 'test-slot-01',
     isPlaceholder: true,
-    learnerLabel: 'Verified Student Slot 01 — Editable Placeholder',
-    programLabel: 'Foundation Course',
+    learnerLabel: 'Verified Student Slot 01 — Piyush Kumar Singh',
+    programLabel: 'Spoken English Foundation',
     quote:
-      'Approved learner testimonial will appear here once submitted and verified by REBEL Spoken English.',
+      'Learning at REBEL Spoken English has helped me understand English better and build confidence in speaking. The simple teaching methods and regular practice make learning enjoyable.',
   },
   {
     id: 'test-slot-02',
     isPlaceholder: true,
-    learnerLabel: 'Verified Student Slot 02 — Editable Placeholder',
+    learnerLabel: 'Verified Student Slot 02 — Mona Jaiswal',
     programLabel: 'Fluent Communication & Confidence',
     quote:
-      'Approved learner feedback on group discussions, fluency habits, and mentorship will be published here.',
+      'The interactive sessions and daily speaking practice have helped me improve my communication skills. I feel more confident expressing my thoughts in English.',
   },
   {
     id: 'test-slot-03',
     isPlaceholder: true,
-    learnerLabel: 'Verified Student Slot 03 — Editable Placeholder',
+    learnerLabel: 'Verified Student Slot 03 — Puja Mishra',
     programLabel: 'Interview & Career Communication',
     quote:
-      'Approved career and interview preparation story will be added here after student consent.',
+      'REBEL Spoken English provides a supportive learning environment. The practical activities and guidance make it easier to improve spoken English and prepare for real-life communication.',
   },
 ];

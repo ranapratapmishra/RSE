@@ -151,9 +151,8 @@ export const LiveClassesPage: React.FC = () => {
           <SectionHeader
             kicker="Demo Previews"
             title="Demo Class Videos"
-            subtitle="Preview REBEL teaching style. Video links activate automatically once official recordings are published."
+            subtitle="Explore REBEL's real classroom learning experience."
           />
-
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {demoVideosData.map((video) => {
               const hasVideo = isValidExternalUrl(video.videoUrl);
@@ -204,7 +203,7 @@ export const LiveClassesPage: React.FC = () => {
                         rel="noopener noreferrer"
                         className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#102D91] hover:bg-[#183DB8] text-white text-sm font-semibold transition-colors"
                       >
-                        <span>Watch Demo</span>
+                        <span>Watch on YouTube</span>
                         <ExternalLink className="w-4 h-4" />
                       </a>
                     ) : (
@@ -214,7 +213,7 @@ export const LiveClassesPage: React.FC = () => {
                         aria-disabled="true"
                         className="w-full px-4 py-2.5 rounded-xl bg-white/6 text-[#A6ACBC] text-sm font-semibold cursor-not-allowed"
                       >
-                        Coming Soon
+                        Watch on YouTube
                       </button>
                     )}
                   </div>

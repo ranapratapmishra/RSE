@@ -194,29 +194,44 @@ export const ContactPage: React.FC = () => {
                 </div>
               </div>
 
-              {/* Optional Map Placeholder */}
-              <div className="rounded-3xl surface-card p-7 space-y-3">
+
+              {/* Clickable Institute Location Map */}
+              <a
+                href="https://maps.app.goo.gl/brGeKQCh9H9UDfSj6"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Rebel Spoken English location in Google Maps"
+                className="block rounded-3xl surface-card p-7 space-y-3 cursor-pointer group hover:border-[#FFD900]/40 transition-all duration-300"
+              >
                 <div className="flex items-center gap-2 text-sm font-bold text-white">
                   <MapPin className="w-4 h-4 text-[#FFD900]" />
                   <span>Institute Location Map</span>
                 </div>
+
                 <div
-                  className="rounded-2xl h-44 flex flex-col items-center justify-center text-center p-5 border border-white/8"
+                  className="rounded-2xl h-44 flex flex-col items-center justify-center text-center p-5 border border-white/8 group-hover:border-[#FFD900]/30 transition-all duration-300"
                   style={{
                     background:
                       'linear-gradient(135deg, rgba(16,45,145,0.22), rgba(101,0,128,0.18), rgba(16,16,20,0.9))',
                   }}
                 >
-                  <MapPin className="w-7 h-7 text-[#FFD900] mb-2" />
+                  <MapPin className="w-7 h-7 text-[#FFD900] mb-2 group-hover:scale-110 transition-transform" />
+
                   <p className="text-sm font-semibold text-white">
-                    <a href="https://maps.app.goo.gl/brGeKQCh9H9UDfSj6">Rebel Spoken English</a>
-              
+                    Rebel Spoken English
                   </p>
+
                   <p className="text-xs text-[#A6ACBC] mt-1 max-w-xs">
-                    3rd Floor Pandui Place , Boring Road Chauraha , Patna Bihar 800001
+                    3rd Floor Pandui Place, Boring Road Chauraha,
+                    Patna Bihar 800001
                   </p>
+
+                  <span className="text-xs text-[#FFD900] mt-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                    Click to View on Google Maps ↗
+                  </span>
                 </div>
-              </div>
+              </a>
+
             </div>
 
             {/* Right Column: Validated Enquiry Form with WhatsApp Handoff */}

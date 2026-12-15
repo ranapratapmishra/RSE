@@ -1,49 +1,41 @@
+
 import { Book } from '../types';
 
-/**
- * Books Showcase Configuration — Version 1.0
- *
- * IMPORTANT: Never use fabricated Amazon links.
- * Replace `amazonUrl: "ADD_AMAZON_PRODUCT_URL_HERE"` with the verified
- * Amazon product URL when ready. Missing or placeholder URLs automatically
- * display a safe disabled "Coming Soon" button.
- */
 export const booksData: Book[] = [
   {
-    id: 'book-spoken-blueprint',
-    title: 'Everyday Spoken English Practice Guide',
-    author: 'Kanhaiya Sir (Editable Placeholder)',
+    id: 'book-rebel-communication-guide',
+    title: 'Rebel Communication Guide',
+    author: 'Kumar Kanhaiya',
     category: 'Spoken English',
     description:
-      'Structured daily speaking patterns, practical sentence drills, and conversation builders for confident everyday English.',
+      'Love your roots, master the voice, and speak English fearlessly.',
     price: null,
-    coverKey: 'bookCoverDefault',
-    amazonUrl: 'https://amzn.in/d/05F8Exon',
-    editionNote: 'Configurable Book Slot 01',
+    coverKey: 'rebelCommunicationCover',
+    amazonUrl: 'https://share.google/YSigBgR1MHLVn021l',
   },
   {
-    id: 'book-vocabulary-fluency',
-    title: 'Active Vocabulary & Expression Handbook',
-    author: 'REBEL Spoken English (Editable Placeholder)',
-    category: 'Vocabulary',
+    id: 'book-speak-english-hero',
+    title: 'Speak English: Become a Hero from Zero',
+    author: 'Kumar Kanhaiya',
+    category: 'Spoken English',
     description:
-      'High-utility phrases, idiomatic expressions, and context-based exercises designed for natural speaking recall.',
+      'Build speaking confidence through practical English and everyday expressions.',
     price: null,
-    coverKey: 'bookCoverDefault',
-    amazonUrl: 'ADD_AMAZON_PRODUCT_URL_HERE',
-    editionNote: 'Configurable Book Slot 02',
+    coverKey: 'speakEnglishHeroCover',
+    amazonUrl:
+      'https://share.google/images/dyqgA9PeltvvUGOyE',
   },
   {
-    id: 'book-grammar-speakers',
-    title: 'Functional Grammar for Confident Speakers',
-    author: 'REBEL Spoken English (Editable Placeholder)',
-    category: 'Grammar',
+    id: 'book-personality-soft-skills',
+    title: 'Mastering Personality and Soft Skills',
+    author: 'Kumar Kanhaiya',
+    category: 'Personality Development',
     description:
-      'Clear, practical grammar essentials focused on spoken accuracy rather than rote textbook rules.',
+      'Develop personality, communication, confidence, and essential soft skills.',
     price: null,
-    coverKey: 'bookCoverDefault',
-    amazonUrl: 'ADD_AMAZON_PRODUCT_URL_HERE',
-    editionNote: 'Configurable Book Slot 03',
+    coverKey: 'personalitySoftSkillsCover',
+    amazonUrl:
+      'https://www.amazon.in/dp/B0HPNQND2W?lv=shuf&channelId=425&plpRedirect=mhFallback',
   },
   {
     id: 'book-interview-readiness',
@@ -51,7 +43,7 @@ export const booksData: Book[] = [
     author: 'REBEL Spoken English (Editable Placeholder)',
     category: 'Career & Interviews',
     description:
-      'Frameworks for clear self-introductions, structured interview answers, and professional communication habits.',
+      'Practical guidance for interviews, self-introductions, and workplace communication.',
     price: null,
     coverKey: 'bookCoverDefault',
     amazonUrl: 'ADD_AMAZON_PRODUCT_URL_HERE',

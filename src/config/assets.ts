@@ -74,6 +74,25 @@ export const assets: Record<string, AssetEntry> = {
     alt: 'REBEL Spoken English hardcover book cover design (replaceable)',
     isTemporaryPlaceholder: true,
   },
+
+  rebelCommunicationCover: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797308370/Rebel_Communication_Guide_Cover.png',
+    alt: 'Rebel Communication Guide by Kumar Kanhaiya',
+    isTemporaryPlaceholder: false,
+  },
+
+  speakEnglishHeroCover: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797308371/Speak_English_Become_a_Hero.png',
+    alt: 'Speak English – Become a Hero from Zero book cover',
+    isTemporaryPlaceholder: false,
+  },
+
+  personalitySoftSkillsCover: {
+    src: 'https://res.cloudinary.com/iccjj1qt/image/upload/v1797308371/Mastering_Personality_and_Soft_Skills.png',
+    alt: 'Mastering Personality and Soft Skills by Kumar Kanhaiya',
+    isTemporaryPlaceholder: false,
+  },
+
 };
 
 export function getAsset(key: string): AssetEntry {

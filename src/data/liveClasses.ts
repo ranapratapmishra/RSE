@@ -37,7 +37,7 @@ export const demoVideosData: DemoVideo[] = [
     category: 'Spoken English',
     duration: null,
     thumbnailKey: 'liveOnlineClass',
-    videoUrl: null,
+    videoUrl: 'https://youtu.be/ggTPapQ4V8U?si=aeWWh8d_ZH5Lsn1q',
   },
   {
     id: 'demo-02',
@@ -45,7 +45,7 @@ export const demoVideosData: DemoVideo[] = [
     category: 'Communication',
     duration: null,
     thumbnailKey: 'groupDiscussion',
-    videoUrl: null,
+    videoUrl: 'https://youtu.be/bgebnHwUXLs?si=5t0lHimZPFwLXjfi',
   },
   {
     id: 'demo-03',
@@ -53,6 +53,6 @@ export const demoVideosData: DemoVideo[] = [
     category: 'Public Speaking',
     duration: null,
     thumbnailKey: 'publicSpeaking',
-    videoUrl: null,
+    videoUrl: 'https://youtu.be/a5kRgOfT3NM',
   },
 ];

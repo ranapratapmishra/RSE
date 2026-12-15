@@ -26,8 +26,8 @@ export const siteConfig = {
   socialLinks: {
     youtube: 'https://www.youtube.com/@rebelspokenenglish',
     instagram: 'https://www.instagram.com/rebelspokenenglish?evlk=b2s5OGVqd3ZkbGtn',
-    facebook: '',
-    linkedin: '',
+    facebook: 'https://www.facebook.com/share/1JYKar1c8p/',
+    linkedin: 'https://www.linkedin.com/in/rebel-spoken-english-328911171?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   },
 
   // Editable mentor profile placeholders (do not fabricate credentials)
@@ -52,20 +52,24 @@ export const siteConfig = {
         value: 'Verified profile details — Editable in siteConfig',
       },
     ],
+
+
     achievements: [
       {
         title: 'Structured Communication Framework',
-        detail: 'Placeholder — Replace with verified institute milestone.',
+        detail: 'Step-by-step English learning, vocabulary, and speaking practice.',
       },
       {
         title: 'Live & Classroom Mentorship',
-        detail: 'Placeholder — Replace with confirmed teaching milestone.',
+        detail: 'Interactive sessions, group discussions, and personal feedback.',
       },
       {
         title: 'Published Learning Guides',
-        detail: 'Placeholder — Replace with verified publication milestone.',
+        detail: 'Practical resources for grammar, vocabulary, and communication.',
       },
     ],
+
+
   },
 
   about: {

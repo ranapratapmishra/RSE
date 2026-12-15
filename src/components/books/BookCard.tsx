@@ -54,43 +54,47 @@ export const BookCard: React.FC<BookCardProps> = ({ book }) => {
           {book.description}
         </p>
 
-        {/* Amazon Purchase CTA or Honest Coming Soon */}
+
+        {/* Amazon Purchase CTA + WhatsApp Enquiry */}
         <div className="pt-4 border-t border-white/8 flex items-center gap-2.5">
+
           {hasAmazonLink && book.amazonUrl ? (
             <a
               href={book.amazonUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#102D91] hover:bg-[#183DB8] text-white text-sm font-semibold transition-colors whitespace-nowrap"
+              className="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-[#102D91] hover:bg-[#183DB8] text-white text-sm font-semibold transition-colors whitespace-nowrap"
             >
               <ShoppingBag className="w-4 h-4" />
-              <span>Buy on Amazon</span>
+              <span>Buy Now</span>
               <ExternalLink className="w-3.5 h-3.5 opacity-80" />
             </a>
           ) : (
-            <>
-              <button
-                type="button"
-                disabled
-                aria-disabled="true"
-                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/6 text-[#A6ACBC] text-sm font-semibold cursor-not-allowed whitespace-nowrap"
-                title="Amazon product URL will be linked once published"
-              >
-                <ShoppingBag className="w-4 h-4 opacity-60" />
-                <span>Coming Soon</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => openBookEnquiry(book.title)}
-                className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#102D91] hover:bg-[#183DB8] text-white text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer"
-                aria-label={`Enquire about ${book.title} on WhatsApp`}
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>Enquire</span>
-              </button>
-            </>
+            <button
+              type="button"
+              disabled
+              aria-disabled="true"
+              className="flex-1 inline-flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-white/6 text-[#A6ACBC] text-sm font-semibold cursor-not-allowed whitespace-nowrap"
+              title="Amazon product URL will be linked once published"
+            >
+              <ShoppingBag className="w-4 h-4 opacity-60" />
+              <span>Coming Soon</span>
+            </button>
           )}
+
+          {/* WhatsApp Enquiry - Available for Every Book */}
+          <button
+            type="button"
+            onClick={() => openBookEnquiry(book.title)}
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#102D91] hover:bg-[#183DB8] text-white text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer"
+            aria-label={`Enquire about ${book.title} on WhatsApp`}
+          >
+            <MessageCircle className="w-4 h-4" />
+            <span>Enquire</span>
+          </button>
+
         </div>
+
       </div>
     </article>
   );
